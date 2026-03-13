@@ -1,0 +1,11 @@
+fastapi==0.104.1
+uvicorn==0.24.0
+pydantic==2.5.0
+python-multipart==0.0.6
+easyocr==1.7.2
+pillow==12.1.1
+opencv-python-headless==4.13.0.92
+numpy==2.4.3
+torch==2.10.0
+torchvision==0.25.0
+
